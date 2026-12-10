@@ -1,0 +1,84 @@
+.targeta > .element {
+    box-sizing: border-box;
+    padding: 8px;
+    margin: 2px;
+    border-radius: 10px;
+    background-color: rgb(253, 253, 253);
+    border: 2px solid;
+    font-weight: 700;
+    line-height: 16.8px;
+    text-align: center;
+    min-width: 30px;
+    flex: 1 1 200px;
+    }
+
+.element img {
+    border-radius: 10px;
+}
+
+.element:hover {
+    border: 2px solid rgb(255, 0, 0);
+    color: white;
+    background-color: black;
+}
+
+
+.tabs {
+    font-family: "Press Start 2P", system-ui;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.2);
+    overflow: hidden;
+}
+
+.tabButtons {
+    display: flex;
+    background: #f5f5f5;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.tabButton {
+    border-bottom: 3px solid transparent;
+    color: #666;
+    cursor: pointer;
+    flex: 1;
+    font-weight: 500;
+    padding: 1rem 1.5rem;
+    text-align: center;
+    transition: all 0.3s;
+    user-select: none;
+}
+
+.tabButton:hover {
+    background: #ebebeb;
+    color: #333;
+}
+
+/* Pestanya activa: el botó que conté el radio marcat (una sola regla!) */
+.tabButton:has(:checked) {
+    background: white;
+    border-bottom-color: #667eea;
+    color: #667eea;
+}
+
+.tab-content {
+    animation: fadeIn 0.4s ease-in;
+    display: none;
+    padding: 2rem;
+}
+
+@keyframes fadeIn {
+    from {
+    opacity: 0;
+    transform: translateY(10px);
+    }
+    to {
+    opacity: 1;
+    transform: translateY(0);
+    }
+}
+
+.tabs:has(#album:checked) .albumes,
+.tabs:has(#sencillo:checked) .sencillos {
+    display: block;
+}
