@@ -1,17 +1,32 @@
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
+@keyframes hover {
   to {
-    opacity: 1;
-    transform: translateY(0);
+      background-color: #202020;
+      transform: scale(1.1);
   }
 }
 
 .tarjeta {
     margin-top: 20vh;
     margin-bottom: 50px;
+}
+
+h1, h2, h3, p {
+  font-family: "Press Start 2P", system-ui;
+  color: #ffffff;
+}
+
+.texto-centrado {
+  animation: fadeIn 1s ease forwards;
+  margin-top: 0px;
+  text-align: center;
+}
+
+.tarjeta.grande {
+  width: 90%;
+}
+
+.tarjeta-enlace {
+  text-decoration: none;
 }
 
 .imagenes-container {
@@ -26,8 +41,21 @@
 }
 
 .imagen {
+  max-width: 500px;
+  text-align: center;
+}
+
+.imagen img {
   width: 500px;
   height: auto;
-  border-radius: 6.67%;
+  border-radius: 12px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
+
+.imagen p {
+  font-size: 0.9rem;
+  margin-top: 10px;
+  color: #ffffff;
+}
+
+/* POR HACER: Incorporar animación SVG / Lottie y botón para desactivarla / activarla, incorporar una animación asociada al desplazo vertical de la página
