@@ -1,0 +1,33 @@
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tarjeta {
+    margin-top: 20vh;
+    margin-bottom: 50px;
+}
+
+.imagenes-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+  animation-delay: 0.2s;
+  margin: auto;
+  gap: 200px;
+}
+
+.imagen {
+  width: 500px;
+  height: auto;
+  border-radius: 6.67%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
