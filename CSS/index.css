@@ -1,38 +1,98 @@
-@keyframes hover {
-  to {
-      background-color: #202020;
-      transform: scale(1.1);
-  }
-}
-
-.tarjeta {
-    margin-top: 20vh;
-    margin-bottom: 50px;
+@keyframes crecer {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
 }
 
 h1, h2, h3, p {
   font-family: "Press Start 2P", system-ui;
   color: #ffffff;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
 .texto-centrado {
   animation: fadeIn 1s ease forwards;
-  margin-top: 0px;
+  margin-bottom: 5vh;
   text-align: center;
 }
 
 .tarjeta.grande {
+  margin-top: 20vh;
   width: 90%;
 }
 
-.tarjeta-enlace {
+.contenedor-animacion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin: 20px auto;
+}
+
+.anim-checkbox {
+  display: none;
+}
+
+.boton-animacion {
+  display: inline-block;
+  font-family: "Press Start 2P", system-ui;
+  align-items: center;
+  background-color: #000000;
+  color: #ffffff;
+  border: 3px solid #ffffff;
+  padding: 10px 16px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.boton-animacion:hover {
+  border-color: #ffff00;
+  color: #ffff00;
+}
+
+.boton-animacion::before {
+  content: "Desactivar animación";
+}
+
+.anim-checkbox:checked ~ .boton-animacion::before {
+  content: "Activar animación";
+}
+
+.anim {
+  display: block;
+  margin: 20px auto;
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+  animation-delay: 0.4s;
+}
+
+.anim-checkbox:checked ~ .anim {
+  display: none;
+}
+
+
+.tarjeta {
+  margin-bottom: 10vh;
+}
+
+.tarjeta.enlace {
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.tarjeta.enlace:hover {
+  background-color: #202020;
+}
+
+
+a {
   text-decoration: none;
 }
 
 .imagenes-container {
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
   opacity: 0;
   animation: fadeIn 1s ease forwards;
   animation-delay: 0.2s;
@@ -57,5 +117,3 @@ h1, h2, h3, p {
   margin-top: 10px;
   color: #ffffff;
 }
-
-/* POR HACER: Incorporar animación SVG / Lottie y botón para desactivarla / activarla, incorporar una animación asociada al desplazo vertical de la página

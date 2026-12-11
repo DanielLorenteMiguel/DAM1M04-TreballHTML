@@ -10,6 +10,7 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+        <script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.js" type="module"></script>
     </head>
      <body>
         <header>
@@ -26,11 +27,11 @@
 
             <nav>
                 <div class="navlink">
-                    <a class="actualp" href="index.html">Inici</a>
-                    <a href="musica.html">Musica</a>
+                    <a class="actualp" href="index.html">Inicio</a>
+                    <a href="musica.html">Música</a>
                     <a href="historia.html">Historia</a>
-                    <a href="concerts.html">Concerts</a>
-                    <a href="contacte.html">Contacte</a>
+                    <a href="concerts.html">Conciertos</a>
+                    <a href="contacte.html">Contacto</a>
                 </div>
             </nav>
         </header>
@@ -44,10 +45,26 @@
                 </div>
             </div>
 
+
+            <div class="contenedor-animacion">
+            <input type="checkbox" id="toggle-anim" class="anim-checkbox">
+            
+            <label for="toggle-anim" class="boton-animacion"></label>
+
+            <dotlottie-player class="anim"
+                src="https://lottie.host/6faf497c-f88d-4a77-b827-10f80e7a6662/meSYHUQSwD.lottie" 
+                background="transparent" 
+                speed="1" 
+                style="width: 300px; height: 300px;" 
+                loop 
+                autoplay>
+            </dotlottie-player>
+            </div>
+
             <h3 class="texto-centrado">Último lanzamiento:</h3>
 
-            <a href="musica.html" class="tarjeta-enlace">
-                <div class="tarjeta">
+            <a href="musica.html">
+                <div class="tarjeta enlace">
                     <img src="recursos/images/musica/deltarune_ch5_soundtrack.jpeg" alt="Deltarune Chapter 5 Soundtrack" class="tarjeta-imagen">
                     <div class="tarjeta-contenido">
                         <h2 class="tarjeta-titulo">DELTARUNE Chapter 5 (Original Game Soundtrack)</h2>
@@ -59,14 +76,18 @@
             <h3 class="texto-centrado">Juegos destacados:</h3>
 
             <div class="imagenes-container">
-                <div class="imagen">
-                    <img src="recursos/images/undertale_logo.jpg" alt="Imagen de Undertale">
-                    <p>UNDERTALE es un RPG donde controlas a un niño humano que cae en el Subsuelo, un mundo aislado lleno de monstruos. Para volver a la superficie, deberás explorar este reino y decidir si luchar contra las criaturas que encuentras o perdonarlas en combates únicos donde tus elecciones cambian por completo la historia.</p>
-                </div>
-               <div class="imagen">
-                    <img src="recursos/images/deltarune_logo.jpg" alt="Imagen de Deltarune">
-                    <p>DELTARUNE es un juego de rol independiente que combina elementos de acción y aventura con una narrativa única y personajes memorables. La historia sigue a un joven llamado Kris, quien cae en un mundo paralelo lleno de monstruos y secretos.</p>
-                </div>
+                <a href="https://undertale.com/" target="_blank" aria-label="Sitio web de UNDERTALE">
+                    <div class="imagen">
+                        <img src="recursos/images/undertale_logo.jpg" alt="Imagen de UNDERTALE">
+                        <p>UNDERTALE es un RPG donde controlas a un niño humano que cae en el Subsuelo, un mundo aislado lleno de monstruos. Para volver a la superficie, deberás explorar este reino y decidir si luchar contra las criaturas que encuentras o perdonarlas en combates únicos donde tus elecciones cambian por completo la historia.</p>
+                    </div>
+                </a>
+                <a href="https://deltarune.com/" target="_blank" aria-label="Sitio web de DELTARUNE">
+                    <div class="imagen">
+                        <img src="recursos/images/deltarune_logo.jpg" alt="Imagen de DELTARUNE">
+                        <p>DELTARUNE es un juego de rol que combina elementos de acción y aventura con una narrativa única y personajes memorables. La historia sigue a un joven llamado Kris en un mundo paralelo similar al de UNDERTALE, quien cae en mundos oscuros llenos de misterios y secretos.</p>
+                    </div>
+                </a>
             </div>
         </main>
         <footer>
