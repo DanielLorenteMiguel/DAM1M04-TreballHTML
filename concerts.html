@@ -6,6 +6,7 @@
         <title>Concerts</title>
          <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1/font/bootstrap-icons.min.css">
         <link rel="stylesheet" href="CSS/global.css">
+        <link rel="stylesheet" href="CSS/concerts.css">
         <link rel="stylesheet" href="CSS/fonts.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,17 +26,188 @@
             </label>
             <nav>
                 <div class="navlink">
-                    <a href="index.html">Inici</a>
-                    <a href="musica.html">Musica</a>
+                    <a href="index.html">Inicio</a>
+                    <a href="musica.html">Música</a>
                     <a href="historia.html">Historia</a>
-                    <a class="actualp" href="concerts.html">Concerts</a>
-                    <a href="contacte.html">Contacte</a>
+                    <a class="actualp" href="concerts.html">Conciertos</a>
+                    <a href="contacte.html">Contacto</a>
                 </div>
             </nav>
         </header>
-        <main>
 
+        <main class="concerts-container">
+            <section class="concert-hero">
+                <div class="hero-image-box">
+                    <img src="recursos/images/conciertos/determination_symphony.jpg" alt="Cartel Undertale Symphony">
+                </div>
+                <div class="hero-content">
+                    <h1 class="hero-title">UNDERTALE: THE DETERMINATION SYMPHONY</h1>
+                    <p class="hero-subtitle">GIRA MUNDIAL OFICIAL 2026 / 2027</p>
+                    <p class="hero-desc">
+                        La banda sonora original de Toby Fox interpretada en directo por una orquesta de 25 músicos junto a proyección sincronizada del juego en pantalla gigante.
+                    </p>
+                    <a href="#fechas" class="btn-undertale">♥ VER FECHAS Y ENTRADAS</a>
+                </div>
+            </section>
+
+            <section class="concert-features">
+                <h2 class="section-title">* ¿QUÉ ES ESTE ESPECTÁCULO?</h2>
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <img src="recursos/images/conciertos/undyne.jpg" alt="Orquesta en directo" class="feature-img">
+                        <div class="feature-body">
+                            <h3>ORQUESTA EN DIRECTO</h3>
+                            <p>25 músicos interpretan arreglos sinfónicos de más de 50 temas clásicos a lo largo de dos actos con intermedio.</p>
+                        </div>
+                    </article>
+
+                    <article class="feature-card">
+                        <img src="recursos/images/conciertos/snowdin.jpg" alt="Pantalla gigante sincronizada" class="feature-img">
+                        <div class="feature-body">
+                            <h3>PANTALLA GIGANTE</h3>
+                            <p>Recorre la historia desde las Ruinas hasta New Home con escenas del juego proyectadas en tiempo real.</p>
+                        </div>
+                    </article>
+
+                    <article class="feature-card">
+                        <img src="recursos/images/conciertos/megalovania.jpeg" alt="Humor y merchandising" class="feature-img">
+                        <div class="feature-body">
+                            <h3>HUMOR Y BIS</h3>
+                            <p>Guiños fieles al juego original (como la pausa de Dogsong o el bis de MEGALOVANIA) y tienda oficial.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="fechas" class="concert-dates">
+                <h2 class="section-title">* PRÓXIMAS FECHAS (2027)</h2>
+
+                <div class="tabs-wrapper">
+                    <input type="radio" name="region-tab" id="tab-espana" checked>
+                    <input type="radio" name="region-tab" id="tab-latam">
+                    <input type="radio" name="region-tab" id="tab-mundo">
+
+                    <div class="tabs-labels">
+                        <label for="tab-espana">ESPAÑA</label>
+                        <label for="tab-latam">LATINOAMÉRICA</label>
+                        <label for="tab-mundo">RESTO DEL MUNDO</label>
+                    </div>
+
+                    <div class="tab-content" id="content-espana">
+                        <div class="date-row">
+                            <span class="date-day">15 FEB 2027</span>
+                            <span class="date-city">Barcelona — Sala Paral·lel 62 (20:00h)</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                        <div class="date-row">
+                            <span class="date-day">16 FEB 2027</span>
+                            <span class="date-city">Barcelona — Sala Paral·lel 62 (20:00h)</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                        <div class="date-row">
+                            <span class="date-day">17 FEB 2027</span>
+                            <span class="date-city">Madrid — The Music Station Príncipe Pío (20:00h)</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                        <div class="date-row">
+                            <span class="date-day">18 FEB 2027</span>
+                            <span class="date-city">Madrid — The Music Station Príncipe Pío (20:00h)</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="content-latam">
+                        <div class="date-row">
+                            <span class="date-day">19 FEB 2027</span>
+                            <span class="date-city">Guadalajara (México) — Teatro Diana</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                        <div class="date-row">
+                            <span class="date-day">21 FEB 2027</span>
+                            <span class="date-city">Monterrey (México) — Showcenter Complex</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                        <div class="date-row">
+                            <span class="date-day">02-03 MAR 2027</span>
+                            <span class="date-city">São Paulo (Brasil) — Teatro Bradesco</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                        <div class="date-row">
+                            <span class="date-day">06 MAR 2027</span>
+                            <span class="date-city">Santiago (Chile) — Teatro Caupolicán</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                        <div class="date-row">
+                            <span class="date-day">09-10 MAR 2027</span>
+                            <span class="date-city">Buenos Aires (Argentina) — Teatro Gran Rex</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                        <div class="date-row">
+                            <span class="date-day">12-13 MAR 2027</span>
+                            <span class="date-city">Lima (Perú) — Gran Teatro Nacional</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="content-mundo">
+                        <div class="date-row">
+                            <span class="date-day">09 ENE 2027</span>
+                            <span class="date-city">Edmonton (Canadá) — Winspear Centre</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                        <div class="date-row">
+                            <span class="date-day">21 FEB 2027</span>
+                            <span class="date-city">Dublín (Irlanda) — National Concert Hall</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                        <div class="date-row">
+                            <span class="date-day">28 FEB 2027</span>
+                            <span class="date-city">Glasgow (Reino Unido) — Royal Concert Hall</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                        <div class="date-row">
+                            <span class="date-day">17 ABR 2027</span>
+                            <span class="date-city">San Diego (EE. UU.) — Cierre de Gira</span>
+                            <a href="https://undertalesymphony.com" target="_blank" class="btn-ticket">ENTRADAS</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="concert-gallery">
+                <h2 class="section-title">* GALERÍA DE LA GIRA</h2>
+                <div class="gallery-grid">
+                    <figure class="gallery-item">
+                        <img src="recursos/images/conciertos/game_over_finale.jpg" alt="Escenario Undertale Symphony">
+                        <figcaption>Proyección sincronizada sobre la orquesta</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="recursos/images/conciertos/merch.jpg" alt="Merchandising oficial">
+                        <figcaption>Ambiente en directo y merchandising oficial</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="concert-faq">
+                <h2 class="section-title">* PREGUNTAS FRECUENTES</h2>
+                
+                <details class="faq-box">
+                    <summary>¿Cuánto dura el concierto?</summary>
+                    <p>Tiene una duración aproximada de 2 horas, dividido en dos actos con un intermedio de 20 minutos.</p>
+                </details>
+
+                <details class="faq-box">
+                    <summary>¿Es apto para todos los públicos?</summary>
+                    <p>Sí, es un evento familiar recomendado para seguidores de UNDERTALE de todas las edades.</p>
+                </details>
+
+                <details class="faq-box">
+                    <summary>¿Dónde se compran las entradas oficiales?</summary>
+                    <p>A través de <a href="https://www.ticketmaster.es/artist/undertale-symphony-entradas/1491433" target="_blank">Ticketmaster</a> y la página oficial de la gira (<a href="https://undertalesymphony.com" target="_blank">undertalesymphony.com</a>).</p>
+                </details>
+            </section>
         </main>
+
         <footer>
             <div class="rrss">
                 <a href="https://x.com/tobyfox?lang=es" target="_blank" aria-label="Twitter">
