@@ -12,7 +12,7 @@
 body {
   margin:0;
   min-height: 100vh;
-  background: linear-gradient(to bottom, #1a1a1a, #3a3a3a);
+  background: linear-gradient(to bottom, #0b0b0b, #1b1b1b);
 }
 
 main {
@@ -25,9 +25,9 @@ main {
   display: flex;
   width: 75%; 
   margin: auto;
-  background-color: #111111;
+  background-color: #000000;
   color: #ffffff;
-  border-radius: 12px;
+  border: 4px solid #ffffff;
   overflow: hidden;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
   font-family: "Press Start 2P", system-ui;
@@ -37,7 +37,7 @@ main {
 .tarjeta-imagen {
   width: 180px;
   object-fit: cover;
-  border-right: 1px solid #333333;
+  border-right: 4px solid #ffffff;
 }
 
 .tarjeta-contenido {
@@ -51,19 +51,19 @@ main {
   padding: 16px 20px;
   font-size: 1.4rem;
   text-align: center;
-  border-bottom: 1px solid #333333;
+  border-bottom: 4px solid #ffffff;
 }
 
 .tarjeta-texto {
   margin: 0;
   padding: 16px 20px;
   font-size: 0.95rem;
-  color: #cccccc;
+  color: #ffffff;
   line-height: 1.5;
 }
 
 header {
-  background-color: rgba(255, 64, 64, 0.99);
+  background-color: rgba(255, 69, 69, 0.99);
   left: 0;
   position: fixed;
   top: 0;
@@ -74,7 +74,7 @@ header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid rgb(156, 156, 156);
+  border-bottom: 4px solid rgb(255, 255, 255);
 }
 
 header .logo {
@@ -106,16 +106,18 @@ header .logo {
 .navlink a{
   font-family: "Press Start 2P", system-ui;
   color: white;
+  transition: color 0.3s ease;
   margin: 30px;
   text-decoration: none;
 }
 .navlink a:hover {
-  color: gray;
+  color: #ffff00;
 }
 
 .navlink .actualp {
-  color: black;
+  color: rgb(255, 136, 253);
 }
+
 footer {
  font-family: "Press Start 2P", system-ui;
  background-color: white;
@@ -134,17 +136,28 @@ footer {
   margin-top: 20px;
   text-decoration: none;
 }
+
+.bi-twitter, .bi-bluesky, .bi-youtube, .bi-spotify {
+  font-size: 2rem;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
 .rrss a:hover .bi-twitter{
+  transition: color 0.3s ease;
   color: #0285FF;
 }
 .rrss a:hover .bi-bluesky{
+  transition: color 0.3s ease;
   color: #0285FF;
 }
 .rrss a:hover .bi-youtube{
+  transition: color 0.3s ease;
   color: #ff0000;
 }
 
 .rrss a:hover .bi-spotify{
+  transition: color 0.3s ease;
   color: #1DB954;
 }
 
@@ -153,6 +166,7 @@ footer {
   margin-right: 20px;
   font-size: 12px;
 }
+
 /* MÒBIL */
 @media (max-width: 768px) {
     .menu-icon {
