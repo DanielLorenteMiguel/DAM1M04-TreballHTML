@@ -3,10 +3,11 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Contacte</title>
+        <title>Toby Fox -Contacto</title>
          <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1/font/bootstrap-icons.min.css">
         <link rel="stylesheet" href="CSS/global.css">
         <link rel="stylesheet" href="CSS/fonts.css">
+        <link rel="stylesheet" href="CSS/contacte.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
@@ -34,16 +35,55 @@
             </nav>
         </header>
         <main>
-            <h2>Contacto</h2>
-            <p>Direccion: </p>
-            <p>White doggo avenue, EEUU</p>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d8719567.282118864!2d-80.28325296404753!3d37.736328747214536!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2ses!4v1797092961100!5m2!1ses!2ses" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+            <div class="tarjeta-contacto">
+                <h2>Contacto</h2>
+                
+                <div class="bloque-info">
+                    <p class="etiqueta">Dirección:</p>
+                    <div class="direccion">
+                        <iframe class="mapa" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d8719567.282118864!2d-80.28325296404753!3d37.736328747214536!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2ses!4v1797092961100!5m2!1ses!2ses" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                        <p class="dato-texto">White doggo avenue, EEUU</p>
+                    </div>
+                </div>
 
-            </iframe>
-            <p>Telefono:</p>
-            <a href="tel:123456789">123456789</a>
-            <p>Correo Electronico:</p>
-            <a href="mailto:tobythefox@gmail.com">tobythefox@gmail.com</a>
+                <div class="bloque-info">
+                    <p class="etiqueta">Teléfono:</p>
+                    <a href="tel:123456789" class="enlace">123-456-789</a>
+                </div>
+
+                <div class="bloque-info">
+                    <p class="etiqueta">Correo Electrónico:</p>
+                    <a href="mailto:tobythefox@gmail.com" class="enlace">tobythefox@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="bloque-formulario">
+                <h3>ENVIAR CORREO</h3>
+                <form action="mailto:tobythefox@gmail.com" method="post" enctype="text/plain" class="form">
+                    <div class="campo-form">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre aquí..." required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="email">Tu correo:</label>
+                        <input type="email" id="email" name="email" placeholder="correo@dominio.extensión" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="asunto">Asunto:</label>
+                        <input type="text" id="asunto" name="asunto" placeholder="Asunto del mensaje..." required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe aquí tu mensaje..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">ENVIAR</button>
+                </form>
+            </div>
         </main>
         <footer>
             <div class="rrss">

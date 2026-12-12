@@ -58,6 +58,7 @@ h2, p {
 }
 
 .tarjeta-texto {
+  font-family: "Inter", sans-serif;
   margin: 0;
   padding: 16px 20px;
   font-size: 0.95rem;
