@@ -105,3 +105,9 @@ label input {
 .tabs:has(#sencillo:checked) .sencillos {
     display: block;
 }
+
+@media (max-width: 768px) {
+    .tabs {
+        width: 100%
+    }
+}

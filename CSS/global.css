@@ -171,8 +171,17 @@ footer {
   font-size: 12px;
 }
 
-/* MÒBIL */
 @media (max-width: 768px) {
+    .tarjeta {
+        width: 95%;
+        flex-direction: column;
+    }
+
+    .tarjeta .tarjeta-imagen {
+      width: 100%;
+      border-bottom: 4px solid #ffffff;
+    }
+
     .menu-icon {
         display: flex;
     }
