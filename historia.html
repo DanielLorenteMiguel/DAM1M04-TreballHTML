@@ -1,24 +1,25 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html lang="es">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Historia</title>
-         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1/font/bootstrap-icons.min.css">
         <link rel="stylesheet" href="CSS/global.css">
         <link rel="stylesheet" href="CSS/fonts.css">
+        <link rel="stylesheet" href="CSS/historia.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Press+Start+2P&display=swap" rel="stylesheet">
     </head>
-     <body>
+    <body>
         <header>
             <a href="index.html">
-                <img src="recursos/images/logo.jpg" width="50" class="logo">
+                <img src="recursos/images/logo.jpg" width="50" class="logo" alt="Logo Toby Fox">
             </a>
             <input type="checkbox" id="menu-toggle" class="menu-checkbox">
             
-            <label for="menu-toggle" class="menu-icon" aria-label="Obrir menú">
+            <label for="menu-toggle" class="menu-icon" aria-label="Abrir menú">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -33,22 +34,113 @@
                 </div>
             </nav>
         </header>
+
         <main>
-            
+            <section class="historia">
+                <div class="caja-dialogo">
+                    <h1>* La evolución sonora de Toby Fox</h1>
+                    <p>De componer en foros de internet con herramientas de 16 bits a redefinir la narrativa musical en los videojuegos modernos mediante el uso magistral del <strong>leitmotiv</strong>.</p>
+                    <a href="#etapa-1" class="btn-explorar">▼ Explorar línea de tiempo</a>
+                </div>
+            </section>
+
+            <div class="subnav-etapas">
+                <a href="#etapa-1">2008: EarthBound</a>
+                <a href="#etapa-2">2010: Homestuck</a>
+                <a href="#etapa-3">2015: UNDERTALE</a>
+                <a href="#etapa-4">2018+: DELTARUNE y AAA</a>
+            </div>
+
+            <section class="timeline-contenedor">
+                
+                <article id="etapa-1" class="etapa-card">
+                    <div class="etapa-fecha">2008 – 2009</div>
+                    <h2 class="etapa-titulo">1. El EarthBound Halloween Hack</h2>
+                    <p class="etapa-descripcion">
+                        Bajo el seudónimo de Radiation y trabajando con las limitaciones técnicas del chip de sonido de Super Nintendo, Fox experimentó con atmósferas oscuras y caóticas. Sus melodías reflejaban la influencia directa de Keiichi Suzuki y Hirokazu Tanaka, pero llevadas a un terreno agresivo y experimental.
+                    </p>
+                    <div class="etapa-hito">
+                        <strong>★ EL HITO:</strong> En 2008 lanzó su ROM hack de EarthBound, cuyo tema para el jefe final fue la primera y cruda versión de <strong>"Megalovania"</strong>.
+                    </div>
+                </article>
+
+                <article id="etapa-2" class="etapa-card">
+                    <div class="etapa-fecha">2010 – 2013</div>
+                    <h2 class="etapa-titulo">2. La era Homestuck</h2>
+                    <p class="etapa-descripcion">
+                        Al unirse al equipo musical del webcómic Homestuck, Fox encontró su verdadero campo de entrenamiento. Componiendo bajo plazos ajustados para una historia extensa, perfeccionó el arte de entrelazar temas de personajes y reorquestarlos en distintos géneros, desde el vals hasta el rock electrónico.
+                    </p>
+                    <div class="etapa-hito">
+                        <strong>★ EL HITO:</strong> Reversionó "Megalovania" dándole su icónica estructura rock/metal y compuso piezas clave como "Rex Duodecim Angelus" y "Black".
+                    </div>
+                </article>
+
+                <article id="etapa-3" class="etapa-card">
+                    <div class="etapa-fecha">2015</div>
+                    <h2 class="etapa-titulo">3. La consagración con UNDERTALE</h2>
+                    <p class="etapa-descripcion">
+                        Como creador solitario del juego, la música y la historia nacieron de forma simultánea. Utilizando soundfonts nostálgicos (de EarthBound o Chrono Trigger), construyó una banda sonora de más de 100 pistas a partir de un puñado de melodías base que mutan según las decisiones morales del jugador.
+                    </p>
+                    <div class="etapa-hito">
+                        <strong>★ EL HITO:</strong> Éxito global con temas inolvidables como "Hopes and Dreams", "Heartache", "Death by Glamour" y la versión definitiva de "Megalovania".
+                    </div>
+                </article>
+
+                <article id="etapa-4" class="etapa-card">
+                    <div class="etapa-fecha">2018 – Presente</div>
+                    <h2 class="etapa-titulo">4. DELTARUNE y colaboraciones AAA</h2>
+                    <p class="etapa-descripcion">
+                        Consolidado como referente, su carrera tomó dos caminos: expandir su propio universo con una producción mucho más madura y compleja (compases irregulares y arreglos orquestales), y colaborar como compositor invitado para gigantes de la industria japonesa.
+                    </p>
+                    <div class="etapa-hito">
+                        <strong>★ EL HITO:</strong> Los capítulos de DELTARUNE ("The World Revolving", "BIG SHOT") y sus composiciones oficiales para <strong>Pokémon</strong> y <strong>Super Smash Bros. Ultimate</strong>.
+                    </div>
+                </article>
+
+            </section>
+
+            <section class="adn-musical">
+                <h2 class="adn-titulo">El ADN de Megalovania</h2>
+                <p class="adn-subtitulo">Un mismo tema, cuatro eras distintas de producción:</p>
+                
+                <div class="adn-grid">
+                    <div class="adn-item">
+                        <span class="adn-year">2008</span>
+                        <h3>EarthBound Hack</h3>
+                        <p>Sonido crudo de 16 bits, guitarras sampleadas agresivas y estética experimental.</p>
+                    </div>
+                    <div class="adn-item">
+                        <span class="adn-year">2011</span>
+                        <h3>Homestuck</h3>
+                        <p>Estructura ampliada, sintetizadores potentes y ritmo frenético de rock electrónico.</p>
+                    </div>
+                    <div class="adn-item">
+                        <span class="adn-year">2015</span>
+                        <h3>UNDERTALE</h3>
+                        <p>La versión definitiva. Equilibrio perfecto entre chiptune clásico y tensión narrativa.</p>
+                    </div>
+                    <div class="adn-item">
+                        <span class="adn-year">2019</span>
+                        <h3>Smash Bros. Ultimate</h3>
+                        <p>Arreglo oficial de alto presupuesto con instrumentación moderna y mezclas de estudio.</p>
+                    </div>
+                </div>
+            </section>
         </main>
+
         <footer>
             <div class="rrss">
                 <a href="https://x.com/tobyfox?lang=es" target="_blank" aria-label="Twitter">
-                <i class="bi bi-twitter"></i>
+                    <i class="bi bi-twitter"></i>
                 </a>
                 <a href="https://bsky.app/profile/tobyfox.undertale.com" target="_blank" aria-label="Bluesky">
-                <i class="bi bi-bluesky"></i>
+                    <i class="bi bi-bluesky"></i>
                 </a>
                 <a href="https://www.youtube.com/channel/UC26hbdeqyPRl7VsnK1UhFPw" target="_blank" aria-label="YouTube">
-                <i class="bi bi-youtube"></i>
+                    <i class="bi bi-youtube"></i>
                 </a>
                 <a href="https://open.spotify.com/intl-es/artist/57DlMWmbVIf2ssJ8QBpBau?autoplay=true" target="_blank" aria-label="Spotify">
-                <i class="bi bi-spotify"></i>
+                    <i class="bi bi-spotify"></i>
                 </a>
             </div>
             <div class="copy">
