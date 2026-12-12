@@ -25,7 +25,7 @@ html {
     font-size: 1.1rem;
     color: #ffffff;
     margin-bottom: 25px;
-    border-left: 5px solid rgba(255, 64, 64, 0.99);
+    border-left: 5px solid #ffff00;
     padding-left: 15px;
     line-height: 1.5;
 }
@@ -67,7 +67,7 @@ html {
 .hero-subtitle {
     font-family: "Press Start 2P", system-ui;
     font-size: 0.85rem;
-    color: #ff4040;
+    color: #ffff00;
     margin: 0 0 25px 0;
 }
 
@@ -115,7 +115,7 @@ html {
 }
 
 .feature-card:hover {
-    border-color: #ff4040;
+    border-color: #ffff00;
 }
 
 .feature-img {
@@ -123,8 +123,13 @@ html {
     height: 170px;
     object-fit: cover;
     border-bottom: 3px solid #ffffff;
+    transition: border-color 0.3s ease;
     background-color: #000000;
     display: block;
+}
+
+.feature-card:hover .feature-img {
+    border-color: #ffff00;
 }
 
 .feature-body {
@@ -241,8 +246,7 @@ html {
 }
 
 .btn-ticket:hover {
-    border-color: #ff4040;
-    color: #ff4040;
+    border-color: #ffff00;
 }
 
 .btn-ticket:hover::before {
@@ -262,6 +266,7 @@ html {
 .gallery-item {
     margin: 0;
     background-color: #111111;
+    transition: border-color 0.3s ease;
     border: 3px solid #ffffff;
     overflow: hidden;
 }
@@ -273,6 +278,10 @@ html {
     display: block;
     background-color: #000000;
     transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    border-color: #ffff00;
 }
 
 .gallery-item:hover img {
@@ -289,9 +298,14 @@ html {
 
 .faq-box {
     background-color: #111111;
+    transition: border-color 0.3s ease;
     border: 3px solid #ffffff;
     margin-bottom: 15px;
     padding: 18px 20px;
+}
+
+.faq-box:hover {
+    border-color: #ffff00;
 }
 
 .faq-box summary {

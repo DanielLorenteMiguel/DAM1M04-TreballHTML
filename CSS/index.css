@@ -1,8 +1,3 @@
-@keyframes crecer {
-  from { transform: scaleX(0); }
-  to { transform: scaleX(1); }
-}
-
 .texto-centrado {
   font-family: "Press Start 2P", system-ui;
   color: #ffffff;
@@ -143,7 +138,7 @@ a {
 }
 
 .imagen p {
-  font-family: "Press Start 2P", system-ui;
+  font-family: "Inter", sans-serif;
   color: #ffffff;
   font-size: 0.9rem;
   margin-top: 10px;

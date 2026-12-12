@@ -1,0 +1,189 @@
+.tarjeta-contacto {
+    animation: fadeIn 0.4s ease-in;
+    font-family: 'Press Start 2P', system-ui;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin: 15vh auto 10vh auto;
+    padding: 30px 40px;
+    border: 6px solid #ffffff;
+    outline: 4px solid #000000;
+    background-color: #000000;
+    color: #ffffff;
+    width: 90%;
+    max-width: 680px;
+    box-sizing: border-box;
+    line-height: 1.8;
+}
+
+.tarjeta-contacto h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 1.4rem;
+    padding-bottom: 20px;
+    margin-top: 0;
+    margin-bottom: 25px;
+    border-bottom: 4px solid #ffffff;
+    letter-spacing: 2px;
+}
+
+.bloque-info {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.etiqueta {
+    color: #ffffff;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.dato-texto {
+    font-size: 0.85rem;
+    color: #cccccc;
+    margin-top: 12px;
+}
+
+.direccion {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mapa {
+    width: 100%;
+    height: 220px;
+    border: 4px solid #ffffff !important;
+}
+
+.mapa:hover {
+    filter: none;
+}
+
+.enlace {
+    display: inline-block;
+    position: relative;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.15s steps(2);
+    word-break: break-all;
+}
+
+.enlace:hover {
+    color: #ffff00;
+}
+
+.bloque-formulario {
+    animation: fadeIn 0.4s ease-in;
+    font-family: 'Press Start 2P', system-ui;
+    width: 50%;
+    min-width: 65vh;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 50px;
+    padding: 25px;
+    border: 4px solid #ffffff;
+    background-color: black;
+}
+
+.bloque-formulario h3 {
+    font-size: 1.1rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.campo-form label {
+    font-size: 0.8rem;
+    color: #ffffff;
+}
+
+.campo-form input,
+.campo-form textarea {
+    font-family: 'Press Start 2P', system-ui;
+    font-size: 0.8rem;
+    background-color: #000000;
+    color: #ffffff;
+    border: 3px solid #ffffff;
+    padding: 12px;
+    width: 100%;
+    box-sizing: border-box;
+    outline: none;
+    line-height: 1.6;
+    resize: vertical;
+}
+
+.campo-form input::placeholder,
+.campo-form textarea::placeholder {
+    color: #666666;
+}
+
+.campo-form input:focus,
+.campo-form textarea:focus {
+    border-color: #ffff00;
+}
+
+.btn {
+    font-family: 'Press Start 2P', system-ui;
+    font-size: 1rem;
+    background-color: #000000;
+    transition: all 0.3s ease;
+    color: #ff7f27;
+    border: 4px solid #ff7f27;
+    padding: 14px 24px;
+    cursor: pointer;
+    align-self: flex-start;
+    margin-top: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn:hover,
+.btn:focus {
+    color: #ffff00;
+    border-color: #ffff00;
+}
+
+@media (max-width: 768px) {
+    .tarjeta-contacto {
+        padding: 20px;
+        border-width: 4px;
+    }
+
+    .tarjeta-contacto h2 {
+        font-size: 1.1rem;
+    }
+
+    .bloque-formulario h3 {
+        font-size: 0.95rem;
+    }
+
+    .etiqueta, .enlace, .dato-texto,
+    .campo-form label, .campo-form input, .campo-form textarea {
+        font-size: 0.7rem;
+    }
+
+    .btn {
+        width: 100%;
+        justify-content: center;
+        font-size: 0.85rem;
+    }
+}
