@@ -1,0 +1,330 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.concerts-container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 110px auto 60px auto;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    animation: fadeIn 1s ease forwards;
+}
+
+.hero-title,
+.section-title,
+.feature-card h3,
+.tabs-labels label,
+.btn-undertale,
+.btn-ticket,
+.faq-box summary {
+    font-family: "Press Start 2P", system-ui;
+}
+
+.section-title {
+    font-size: 1.1rem;
+    color: #ffffff;
+    margin-bottom: 25px;
+    border-left: 5px solid rgba(255, 64, 64, 0.99);
+    padding-left: 15px;
+    line-height: 1.5;
+}
+
+.concert-hero {
+    background-color: #111111;
+    border: 4px solid #ffffff;
+    margin-bottom: 50px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+}
+
+.hero-image-box {
+    width: 100%;
+    height: 280px;
+    border-bottom: 4px solid #ffffff;
+    background-color: #000000;
+}
+
+.hero-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-content {
+    padding: 35px 30px;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 1.45rem;
+    line-height: 1.6;
+    margin: 0 0 15px 0;
+    color: #ffffff;
+}
+
+.hero-subtitle {
+    font-family: "Press Start 2P", system-ui;
+    font-size: 0.85rem;
+    color: #ff4040;
+    margin: 0 0 25px 0;
+}
+
+.hero-desc {
+    max-width: 750px;
+    margin: 0 auto 30px auto;
+    color: #cccccc;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.btn-undertale {
+    display: inline-block;
+    background-color: #111111;
+    color: #ff9900;
+    border: 3px solid #ff9900;
+    padding: 15px 25px;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.btn-undertale:hover {
+    background-color: #ff9900;
+    color: #111111;
+    transform: scale(1.03);
+}
+
+.concert-features {
+    margin-bottom: 55px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    background-color: #111111;
+    border: 3px solid #ffffff;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.3s ease;
+}
+
+.feature-card:hover {
+    border-color: #ff4040;
+}
+
+.feature-img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-bottom: 3px solid #ffffff;
+    background-color: #000000;
+    display: block;
+}
+
+.feature-body {
+    padding: 22px 20px;
+    text-align: center;
+}
+
+.feature-card h3 {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin: 0 0 15px 0;
+    color: #ffffff;
+}
+
+.feature-card p {
+    color: #cccccc;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.concert-dates {
+    margin-bottom: 55px;
+}
+
+.tabs-wrapper input[type="radio"] {
+    display: none;
+}
+
+.tabs-labels {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 0;
+    flex-wrap: wrap;
+}
+
+.tabs-labels label {
+    background-color: #222222;
+    color: #cccccc;
+    border: 3px solid #555555;
+    border-bottom: none;
+    padding: 14px 20px;
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.tabs-labels label:hover {
+    color: #ffffff;
+}
+
+#tab-espana:checked ~ .tabs-labels label[for="tab-espana"],
+#tab-latam:checked ~ .tabs-labels label[for="tab-latam"],
+#tab-mundo:checked ~ .tabs-labels label[for="tab-mundo"] {
+    background-color: #111111;
+    color: #ff4040;
+    border-color: #ffffff;
+}
+
+.tab-content {
+    display: none;
+    background-color: #111111;
+    border: 3px solid #ffffff;
+    padding: 10px 25px;
+}
+
+#tab-espana:checked ~ #content-espana,
+#tab-latam:checked ~ #content-latam,
+#tab-mundo:checked ~ #content-mundo {
+    display: block;
+}
+
+.date-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 10px;
+    border-bottom: 1px solid #333333;
+    gap: 15px;
+}
+
+.date-row:last-child {
+    border-bottom: none;
+}
+
+.date-day {
+    font-family: "Press Start 2P", system-ui;
+    font-size: 0.75rem;
+    color: #ff9900;
+    min-width: 170px;
+}
+
+.date-city {
+    flex: 1;
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+.btn-ticket {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    padding: 10px 16px;
+    font-size: 0.7rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.btn-ticket::before {
+    content: "♥ ";
+    color: #ff0000;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.btn-ticket:hover {
+    border-color: #ff4040;
+    color: #ff4040;
+}
+
+.btn-ticket:hover::before {
+    opacity: 1;
+}
+
+.concert-gallery {
+    margin-bottom: 55px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    margin: 0;
+    background-color: #111111;
+    border: 3px solid #ffffff;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    background-color: #000000;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.04);
+}
+
+.gallery-item figcaption {
+    padding: 12px 15px;
+    font-size: 0.9rem;
+    color: #cccccc;
+    border-top: 2px solid #333333;
+    text-align: center;
+}
+
+.faq-box {
+    background-color: #111111;
+    border: 3px solid #ffffff;
+    margin-bottom: 15px;
+    padding: 18px 20px;
+}
+
+.faq-box summary {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    cursor: pointer;
+    color: #ffffff;
+    list-style: none;
+}
+
+.faq-box summary::before {
+    content: "► ";
+    color: #ff4040;
+}
+
+.faq-box[open] summary::before {
+    content: "▼ ";
+}
+
+.faq-box p {
+    margin: 15px 0 0 0;
+    padding-top: 12px;
+    border-top: 1px solid #333333;
+    color: #cccccc;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.faq-box a {
+    color: #ff4040;
+    text-decoration: none;
+}
+
+.faq-box a:hover {
+    text-decoration: underline;
+}
