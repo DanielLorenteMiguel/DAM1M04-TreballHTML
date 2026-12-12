@@ -328,3 +328,38 @@ html {
 .faq-box a:hover {
     text-decoration: underline;
 }
+
+@media (max-width: 768px) {
+    .concerts-container {
+        width: 92%;
+        margin-top: 95px;
+    }
+
+    .hero-image-box {
+        height: 180px;
+    }
+
+    .hero-title {
+        font-size: 1.1rem;
+    }
+
+    .features-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .date-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .btn-ticket {
+        align-self: flex-start;
+    }
+
+    .tabs-labels label {
+        width: 100%;
+        border-bottom: 3px solid #555555;
+    }
+}
