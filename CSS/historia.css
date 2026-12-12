@@ -338,7 +338,6 @@ section, article {
     background-color: #ff4040;
 }
 
-/* RESPONSIVE MÓVIL */
 @media (max-width: 768px) {
     .carrusel-slides {
         height: 260px;
