@@ -171,6 +171,10 @@ footer {
   font-size: 12px;
 }
 
+.copy p {
+  color: black;
+}
+
 @media (max-width: 768px) {
     .tarjeta {
         width: 95%;
